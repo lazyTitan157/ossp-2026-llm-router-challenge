@@ -1,0 +1,7 @@
+# SPDX-FileCopyrightText: Copyright 2026 ossp-2026-llm-router-challenge contributors
+# SPDX-License-Identifier: Apache-2.0
+
+# Training-only dependency.  The submission image contains no third-party
+# Python packages: the router runtime in src/ossp_router/route/ imports the
+# standard library and the frozen v1 protocol helpers only.
+numpy>=1.24,<3
