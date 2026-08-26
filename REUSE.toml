@@ -28,6 +28,14 @@ precedence = "override"
 SPDX-FileCopyrightText = "Copyright 2026 SK TELECOM CO., LTD."
 SPDX-License-Identifier = "Apache-2.0"
 
+# Fitted coefficients produced by training/train.py from the public Train
+# split.  Derived from this project's own code and the public outcome files.
+[[annotations]]
+path = "src/ossp_router/resources/router-artifact.v1.json"
+precedence = "override"
+SPDX-FileCopyrightText = "Copyright 2026 ossp-2026-llm-router-challenge contributors"
+SPDX-License-Identifier = "Apache-2.0"
+
 [[annotations]]
 path = [
   "data/dev/inputs-base.json",
