@@ -107,6 +107,11 @@ LOCAL_GENERATED_PREFIXES = (
     (".git",),
     (".ruff_cache",),
     (".venv",),
+    # The README's materialization step creates .venv-data, and training uses
+    # .venv-train; neither is committed, but both sit outside the ".venv"
+    # prefix and would otherwise be scanned for SPDX tags and symlinks.
+    (".venv-data",),
+    (".venv-train",),
     (".venv-data",),
     ("build",),
     ("dist",),
@@ -648,10 +653,22 @@ class RepositoryPolicyTest(unittest.TestCase):
             "!src/ossp_router/protocol.py",
             "!src/ossp_router/runtime.py",
             "!src/ossp_router/scoring.py",
+            # Participant router: every runtime module and the fitted
+            # artifact must be re-included by name, because the first line of
+            # this file excludes the whole tree.
+            "!src/ossp_router/route/",
+            "src/ossp_router/route/**",
+            "!src/ossp_router/route/__init__.py",
+            "!src/ossp_router/route/allocate.py",
+            "!src/ossp_router/route/cost.py",
+            "!src/ossp_router/route/features.py",
+            "!src/ossp_router/route/main.py",
+            "!src/ossp_router/route/predict.py",
             "!src/ossp_router/resources/",
             "src/ossp_router/resources/**",
             "!src/ossp_router/resources/__init__.py",
             "!src/ossp_router/resources/routing-policy.v1.json",
+            "!src/ossp_router/resources/router-artifact.v1.json",
             "!baselines/",
             "baselines/**",
             "!baselines/feature_budget.py",

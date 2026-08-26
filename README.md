@@ -142,6 +142,11 @@ PYTHONPATH=src python3 -m ossp_router.cli self-check \
   --report build/prompt-heuristic-report.json
 ```
 
+> **이 fork의 구현**: 참가팀 라우터는
+> [`src/ossp_router/route/`](src/ossp_router/route/)에 있으며 설계와 재현 절차는
+> [`ROUTER.md`](ROUTER.md)에 정리했습니다. 아래 안내는 원본 저장소의 baseline
+> 설명이며 그대로 유지합니다.
+
 [`src/ossp_router/heuristic.py`](src/ossp_router/heuristic.py)의 특징 추출과
 `select_model`을 바꾸는 것이 가장 짧은 구현 경로입니다. 등급·문항 ID·입력
 순서가 아니라 프롬프트 내용만 모델 선택 함수에 전달하십시오. 더 강한 특징
