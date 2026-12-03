@@ -1,0 +1,12 @@
+# SPDX-FileCopyrightText: Copyright 2026 ossp-2026-llm-router-challenge contributors
+# SPDX-License-Identifier: Apache-2.0
+#
+# Runtime dependencies for the governance gateway. Kept separate from the
+# contest router, which stays standard-library only for its frozen container.
+fastapi>=0.165
+uvicorn[standard]>=0.30
+httpx>=0.27
+pydantic>=2.7
+pydantic-settings>=2.3
+sqlalchemy>=2.0
+aiosqlite>=0.20

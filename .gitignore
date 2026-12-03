@@ -18,6 +18,9 @@
 .venv/
 /.venv-data/
 /.venv-train/
+/.venv-gateway/
+gateway.db
+gateway.db-*
 __pycache__/
 build/
 /data/cache/
